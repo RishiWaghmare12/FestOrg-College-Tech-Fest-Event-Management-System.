@@ -237,19 +237,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👨‍💻 Author
-
-**Krishna Rane**
-
-- GitHub: [@krishnarane2005](https://github.com/krishnarane2005)
-
----
-
-<div align="center">
-
-⭐ Star this repo if you find it helpful!
-
-</div>
