@@ -75,7 +75,7 @@
 ## 📁 Project Structure
 
 ```
-FestOrg/
+FestOrg-College-Tech-Fest-Event-Management-System/
 ├── backend/                        # Spring Boot application
 │   ├── src/
 │   │   ├── main/
@@ -105,8 +105,10 @@ FestOrg/
 │   ├── vite.config.ts
 │   └── package.json
 │
-├── docker-compose.yml              # Compose config for full stack
+├── docker-compose.yml              # Docker Compose configuration
 ├── .env.example                    # Environment variable template
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
@@ -157,8 +159,8 @@ Use this approach when you want to run the app locally for development.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/krishnarane2005/FestOrg.git
-cd FestOrg
+git clone https://github.com/RishiWaghmare12/FestOrg-College-Tech-Fest-Event-Management-System..git
+cd FestOrg-College-Tech-Fest-Event-Management-System.
 ```
 
 ### 2. Set up the database
@@ -213,8 +215,8 @@ Use this approach to run the full stack with a single command.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/krishnarane2005/FestOrg.git
-cd FestOrg
+git clone https://github.com/RishiWaghmare12/FestOrg-College-Tech-Fest-Event-Management-System..git
+cd FestOrg-College-Tech-Fest-Event-Management-System.
 ```
 
 ### 2. Create the environment file
@@ -266,8 +268,8 @@ docker compose down
 If you want to skip the build step, pull the pre-built images:
 
 ```bash
-docker pull krishnarane2005/festorg-backend:v1.0
-docker pull krishnarane2005/festorg-frontend:v1.0
+docker pull rishiwaghmare12/festorg-college-tech-fest-backend:v1.0
+docker pull rishiwaghmare12/festorg-college-tech-fest-frontend:v1.0
 ```
 
 Then run with Docker Compose as shown above.
@@ -336,7 +338,7 @@ Then run with Docker Compose as shown above.
 <<<<<<< HEAD
 ## 👨‍💻 Author
 
-**Krishna Rane** — [@krishnarane2005](https://github.com/krishnarane2005)
+**Rishi Waghmare** — [@RishiWaghmare12](https://github.com/RishiWaghmare12)
 
 ---
 
