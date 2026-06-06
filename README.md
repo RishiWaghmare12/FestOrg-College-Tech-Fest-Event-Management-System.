@@ -333,6 +333,7 @@ Then run with Docker Compose as shown above.
 
 ---
 
+<<<<<<< HEAD
 ## 👨‍💻 Author
 
 **Krishna Rane** — [@krishnarane2005](https://github.com/krishnarane2005)
@@ -342,3 +343,8 @@ Then run with Docker Compose as shown above.
 <div align="center">
 ⭐ Star this repo if you find it helpful!
 </div>
+=======
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+>>>>>>> ddfb7ab10e5aaf1b9440e5740bce04fb485aee25
