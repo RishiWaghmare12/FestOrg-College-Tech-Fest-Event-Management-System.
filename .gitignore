@@ -1,0 +1,38 @@
+# Environment files
+.env
+.env.local
+.env.production
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+target/
+dist/
+build/
+node_modules/
+
+# Docker
+docker-compose.override.yml
+
+# Java
+*.class
+*.jar
+*.war
+
+# Credentials/Secrets
+*.pem
+*.key
+credentials/
+secrets/
