@@ -263,19 +263,6 @@ docker compose down
 
 ---
 
-## 📦 Pull Pre-built Images from Docker Hub
-
-If you want to skip the build step, pull the pre-built images:
-
-```bash
-docker pull rishiwaghmare12/festorg-college-tech-fest-backend:v1.0
-docker pull rishiwaghmare12/festorg-college-tech-fest-frontend:v1.0
-```
-
-Then run with Docker Compose as shown above.
-
----
-
 ## 📡 API Reference
 
 ### Auth
